@@ -126,3 +126,31 @@ These sections cover the languages the owner uses in their own repositories.
 - Use [ESLint](https://eslint.org/) for linting and
   [Prettier](https://prettier.io/) for formatting in CI (Best practice).
 - Enable `strict` mode in `tsconfig.json` (Best practice).
+
+## Recommended agent skills for code quality
+
+Optional agent skills that help keep generated code clean. They add no new rules; they help
+follow the rules above. Sources are the repos listed in the video
+["Useful AI Skills That'll Clean Your Slop"](https://youtu.be/e4fd9cG3N2Q) by The Coding Sloth.
+
+- **After the agent finishes a change:** run
+  [deslop](https://github.com/cursor/plugins/tree/main/cursor-team-kit/skills/deslop) to remove
+  unnecessary comments, abnormal defensive checks, `any` casts and deep nesting, then run
+  [thermo-nuclear-code-quality-review](https://github.com/cursor/plugins/tree/main/cursor-team-kit/skills/thermo-nuclear-code-quality-review)
+  in a separate conversation for a strict maintainability review.
+- **Permanent lint rules for JavaScript and TypeScript:**
+  [migrate-oxlint-config](https://github.com/cloudflare/oxlint-config/tree/main/skills/migrate-oxlint-config)
+  moves a project to Cloudflare's shared Oxlint rules. Only for JS/TS projects; it replaces the
+  ESLint entry under TypeScript below if adopted.
+- **Architecture of growing projects:**
+  [improve-codebase-architecture](https://github.com/mattpocock/skills/tree/main/skills/engineering/improve-codebase-architecture)
+  reports tangled or overly split modules as an HTML report and plans one fix at a time.
+- **Before writing a spec:**
+  [grill-me](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) interviews
+  the owner. Questions are asked one at a time (Owner rule).
+- **Proving that work is done:**
+  [create-verification-skill](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill)
+  generates a project-local skill that drives the app like a user and saves proof.
+- **UI work only:** [Impeccable](https://github.com/pbakaus/impeccable),
+  [jakubkrehel/skills](https://github.com/jakubkrehel/skills) (better-interface) and
+  [emilkowalski/skills](https://github.com/emilkowalski/skills) (animation).
