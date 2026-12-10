@@ -49,7 +49,7 @@
 
 ## How to Contribute
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for commit rules, pull requests and secrets handling.
+Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for commit rules, pull requests and secrets handling, and [docs/CODING_STANDARDS.md](docs/CODING_STANDARDS.md) for the coding standards and best practices.
 
 ## Credits
 

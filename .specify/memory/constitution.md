@@ -30,6 +30,8 @@ Behaviour that matters to the goal is covered by tests. Tests live in `tests/`.
 - Commits follow Conventional Commits (see `CONTRIBUTING.md`).
 - CI must pass before a pull request is merged.
 
+Coding standards live in `docs/CODING_STANDARDS.md`.
+
 ## Governance
 
 This constitution is the default for projects created from this template.

@@ -1,5 +1,7 @@
 # Contributing
 
+Coding standards and best practices live in [docs/CODING_STANDARDS.md](docs/CODING_STANDARDS.md).
+
 ## Commits
 
 - Use [Conventional Commits](https://www.conventionalcommits.org/): `feat:`, `fix:`, `docs:`, `chore:`, `ci:`, `refactor:`, `test:`.
